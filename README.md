@@ -1,6 +1,6 @@
 # 📊 Customer Churn Analysis Dashboard
 
-![Dashboard Preview](./images/dashboard-preview.jpg)
+![Dashboard Preview](./images/dashboard_preview.jpg)
 
 ## 🧭 Project Overview
 
